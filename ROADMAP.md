@@ -11,8 +11,8 @@ _Last updated: 2026-11-29_
 | [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | Talks to a real LLM | 2026-12-07 | 0/6 features |
 | [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Cited answers, live on the internet | 2026-12-14 | 0/6 features |
 | [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | The ship-readiness report | 2026-12-21 | 0/6 features |
-| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Production operations | 2026-12-28 | 0/5 features |
-| [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2026-12-30 | 0/0 features |
+| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Production operations | 2026-12-28 | 0/6 features |
+| [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2026-12-30 | 0/1 features |
 
 ## 🚧 Shipping now (v0.1.0)
 
@@ -38,10 +38,17 @@ _Last updated: 2026-11-29_
 - [F17 Prompt-injection test pack](https://github.com/aiwithsubh/shipready/issues/17) (#17)
 - [F18 PII redaction before LLM calls and logs](https://github.com/aiwithsubh/shipready/issues/18) (#18)
 - [F19 Trace every request](https://github.com/aiwithsubh/shipready/issues/19) (#19)
+- [F20 Postgres + pgvector on Neon](https://github.com/aiwithsubh/shipready/issues/20) (#20)
+- [F21 Ops dashboard (Streamlit)](https://github.com/aiwithsubh/shipready/issues/21) (#21)
+- [F22 Triage agent for failed eval cases](https://github.com/aiwithsubh/shipready/issues/22) (#22)
+- [F23 MCP server: ask and run_eval tools](https://github.com/aiwithsubh/shipready/issues/23) (#23)
+- [F24 Deploy the dashboard + docker compose](https://github.com/aiwithsubh/shipready/issues/24) (#24)
+- [F25 First fixes requested by real users](https://github.com/aiwithsubh/shipready/issues/25) (#25)
 
 ## 💡 Later (ideas, not scheduled)
 
-_No ideas logged._
+- [Model-swap comparison (same eval set on two models, score diff)](https://github.com/aiwithsubh/shipready/issues/26) (#26)
+- [Hybrid search (keyword BM25 + vectors) and a reranker](https://github.com/aiwithsubh/shipready/issues/27) (#27)
 
 ## ✅ Shipped
 
