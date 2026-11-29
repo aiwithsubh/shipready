@@ -1,0 +1,22 @@
+name: Feature
+description: One shippable feature (about one day of work)
+labels: ["feature"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What and why
+      description: What the feature does, in a sentence a non-engineer understands.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: A checklist. Each item should be something a test or a demo can prove.
+      value: |
+        - [ ] 
+        - [ ] Tests added
+        - [ ] CHANGELOG.md line under [Unreleased]
+    validations:
+      required: true

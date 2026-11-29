@@ -1,0 +1,34 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Each step only runs once the file it needs exists, so CI stays green while the
+# project is still being set up (pyproject.toml arrives with F01, the Dockerfile with F12).
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v4
+        if: hashFiles('pyproject.toml') != ''
+      - name: Install dependencies
+        if: hashFiles('pyproject.toml') != ''
+        run: uv sync
+      - name: Lint
+        if: hashFiles('pyproject.toml') != ''
+        run: uv run ruff check .
+      - name: Tests
+        if: hashFiles('pyproject.toml') != ''
+        run: uv run pytest -q
+        env:
+          LLM_PROVIDER: fake
+  docker:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Docker image
+        if: hashFiles('Dockerfile') != ''
+        run: docker build -t shipready:ci .

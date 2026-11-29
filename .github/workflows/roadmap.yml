@@ -1,0 +1,40 @@
+name: Roadmap
+# Rebuilds ROADMAP.md whenever an issue or milestone changes, so the roadmap never goes stale.
+on:
+  issues:
+    types: [opened, closed, reopened, milestoned, demilestoned, labeled, unlabeled, edited]
+  milestone:
+    types: [created, closed, opened, edited]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: roadmap
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild ROADMAP.md
+        run: python scripts/update_roadmap.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if it changed
+        run: |
+          if [ -z "$(git status --porcelain ROADMAP.md)" ]; then
+            echo "Roadmap unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ROADMAP.md
+          git commit -m "docs: update roadmap [skip ci]"
+          git pull --rebase
+          git push
