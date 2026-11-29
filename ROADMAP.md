@@ -49,6 +49,11 @@ _Last updated: 2026-11-29_
 
 - [Model-swap comparison (same eval set on two models, score diff)](https://github.com/aiwithsubh/shipready/issues/26) (#26)
 - [Hybrid search (keyword BM25 + vectors) and a reranker](https://github.com/aiwithsubh/shipready/issues/27) (#27)
+- [GitHub Action: run ShipReady on every pull request](https://github.com/aiwithsubh/shipready/issues/28) (#28)
+- [More model providers (Claude, OpenAI, local Ollama)](https://github.com/aiwithsubh/shipready/issues/29) (#29)
+- [Versioned eval datasets](https://github.com/aiwithsubh/shipready/issues/30) (#30)
+- [Multi-tenant API keys and per-key usage limits](https://github.com/aiwithsubh/shipready/issues/31) (#31)
+- [Slack bot front end](https://github.com/aiwithsubh/shipready/issues/32) (#32)
 
 ## ✅ Shipped
 
