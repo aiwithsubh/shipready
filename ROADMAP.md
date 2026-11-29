@@ -54,6 +54,8 @@ _Last updated: 2026-11-29_
 - [Versioned eval datasets](https://github.com/aiwithsubh/shipready/issues/30) (#30)
 - [Multi-tenant API keys and per-key usage limits](https://github.com/aiwithsubh/shipready/issues/31) (#31)
 - [Slack bot front end](https://github.com/aiwithsubh/shipready/issues/32) (#32)
+- [PDF and HTML document ingestion](https://github.com/aiwithsubh/shipready/issues/33) (#33)
+- [Scheduled nightly eval runs with alerts](https://github.com/aiwithsubh/shipready/issues/34) (#34)
 
 ## ✅ Shipped
 
