@@ -8,19 +8,24 @@ _Last updated: 2026-11-29_
 
 | Version | Theme | Due | Progress |
 |---|---|---|---|
-| [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | Talks to a real LLM | 2026-12-07 | 0/3 features |
-| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Cited answers, live on the internet | 2026-12-14 | 0/0 features |
+| [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | Talks to a real LLM | 2026-12-07 | 0/6 features |
+| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Cited answers, live on the internet | 2026-12-14 | 0/3 features |
 | [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | The ship-readiness report | 2026-12-21 | 0/0 features |
 | [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Production operations | 2026-12-28 | 0/0 features |
 | [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2026-12-30 | 0/0 features |
 
 ## 🚧 Shipping now (v0.1.0)
 
-_Nothing in progress._
+- [F01 Project skeleton: FastAPI app with /health and /version](https://github.com/aiwithsubh/shipready/issues/1) (#1)
+- [F02 Split documents into overlapping chunks](https://github.com/aiwithsubh/shipready/issues/2) (#2)
+- [F03 Load a folder of Markdown documents](https://github.com/aiwithsubh/shipready/issues/3) (#3)
+- [F04 Real Gemini provider](https://github.com/aiwithsubh/shipready/issues/4) (#4)
+- [F05 JSON output, retries and Groq fallback](https://github.com/aiwithsubh/shipready/issues/5) (#5)
+- [F06 Cost estimate and structured logs per LLM call](https://github.com/aiwithsubh/shipready/issues/6) (#6)
 
 ## ⏭️ Next
 
-_Nothing planned yet._
+- [F07 Ingest: embed chunks and save an index](https://github.com/aiwithsubh/shipready/issues/7) (#7)
 
 ## 💡 Later (ideas, not scheduled)
 
