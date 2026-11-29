@@ -9,8 +9,8 @@ _Last updated: 2026-11-29_
 | Version | Theme | Due | Progress |
 |---|---|---|---|
 | [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | Talks to a real LLM | 2026-12-07 | 0/6 features |
-| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Cited answers, live on the internet | 2026-12-14 | 0/3 features |
-| [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | The ship-readiness report | 2026-12-21 | 0/0 features |
+| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Cited answers, live on the internet | 2026-12-14 | 0/6 features |
+| [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | The ship-readiness report | 2026-12-21 | 0/4 features |
 | [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Production operations | 2026-12-28 | 0/0 features |
 | [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2026-12-30 | 0/0 features |
 
@@ -26,6 +26,10 @@ _Last updated: 2026-11-29_
 ## ⏭️ Next
 
 - [F07 Ingest: embed chunks and save an index](https://github.com/aiwithsubh/shipready/issues/7) (#7)
+- [F08 Retrieve the top-k relevant chunks](https://github.com/aiwithsubh/shipready/issues/8) (#8)
+- [F09 Grounded answers with citations](https://github.com/aiwithsubh/shipready/issues/9) (#9)
+- [F10 Ingest straight from Notion](https://github.com/aiwithsubh/shipready/issues/10) (#10)
+- [F11 Rate limit and daily cost cap](https://github.com/aiwithsubh/shipready/issues/11) (#11)
 
 ## 💡 Later (ideas, not scheduled)
 
