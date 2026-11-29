@@ -16,10 +16,10 @@ _Last updated: 2026-11-29_
 
 ## 🚧 Shipping now (v0.1.0)
 
-- [F01 Project skeleton: FastAPI app with /health and /version](https://github.com/aiwithsubh/shipready/issues/1) (#1)
+- [F01 Project setup: a uv package with tests and a clean lint](https://github.com/aiwithsubh/shipready/issues/1) (#1)
 - [F02 Split documents into overlapping chunks](https://github.com/aiwithsubh/shipready/issues/2) (#2)
 - [F03 Load a folder of Markdown documents](https://github.com/aiwithsubh/shipready/issues/3) (#3)
-- [F04 Real Gemini provider](https://github.com/aiwithsubh/shipready/issues/4) (#4)
+- [F04 First real LLM call with Gemini](https://github.com/aiwithsubh/shipready/issues/4) (#4)
 - [F05 JSON output, retries and Groq fallback](https://github.com/aiwithsubh/shipready/issues/5) (#5)
 - [F06 Cost estimate and structured logs per LLM call](https://github.com/aiwithsubh/shipready/issues/6) (#6)
 
@@ -27,7 +27,7 @@ _Last updated: 2026-11-29_
 
 - [F07 Ingest: embed chunks and save an index](https://github.com/aiwithsubh/shipready/issues/7) (#7)
 - [F08 Retrieve the top-k relevant chunks](https://github.com/aiwithsubh/shipready/issues/8) (#8)
-- [F09 Grounded answers with citations](https://github.com/aiwithsubh/shipready/issues/9) (#9)
+- [F09 Your API: /health, /version and grounded answers on /ask](https://github.com/aiwithsubh/shipready/issues/9) (#9)
 - [F10 Ingest straight from Notion](https://github.com/aiwithsubh/shipready/issues/10) (#10)
 - [F11 Rate limit and daily cost cap](https://github.com/aiwithsubh/shipready/issues/11) (#11)
 - [F12 Deploy the API to Render (public URL)](https://github.com/aiwithsubh/shipready/issues/12) (#12)
