@@ -10,8 +10,8 @@ _Last updated: 2026-11-29_
 |---|---|---|---|
 | [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | Talks to a real LLM | 2026-12-07 | 0/6 features |
 | [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Cited answers, live on the internet | 2026-12-14 | 0/6 features |
-| [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | The ship-readiness report | 2026-12-21 | 0/4 features |
-| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Production operations | 2026-12-28 | 0/0 features |
+| [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | The ship-readiness report | 2026-12-21 | 0/6 features |
+| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Production operations | 2026-12-28 | 0/5 features |
 | [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2026-12-30 | 0/0 features |
 
 ## 🚧 Shipping now (v0.1.0)
@@ -30,6 +30,14 @@ _Last updated: 2026-11-29_
 - [F09 Grounded answers with citations](https://github.com/aiwithsubh/shipready/issues/9) (#9)
 - [F10 Ingest straight from Notion](https://github.com/aiwithsubh/shipready/issues/10) (#10)
 - [F11 Rate limit and daily cost cap](https://github.com/aiwithsubh/shipready/issues/11) (#11)
+- [F12 Deploy the API to Render (public URL)](https://github.com/aiwithsubh/shipready/issues/12) (#12)
+- [F13 Golden set and retrieval eval (hit@k)](https://github.com/aiwithsubh/shipready/issues/13) (#13)
+- [F14 LLM-as-judge for faithfulness and relevance](https://github.com/aiwithsubh/shipready/issues/14) (#14)
+- [F15 SHIP / FIX-FIRST report + one-page go-live brief](https://github.com/aiwithsubh/shipready/issues/15) (#15)
+- [F16 Customer pilot demo scenario](https://github.com/aiwithsubh/shipready/issues/16) (#16)
+- [F17 Prompt-injection test pack](https://github.com/aiwithsubh/shipready/issues/17) (#17)
+- [F18 PII redaction before LLM calls and logs](https://github.com/aiwithsubh/shipready/issues/18) (#18)
+- [F19 Trace every request](https://github.com/aiwithsubh/shipready/issues/19) (#19)
 
 ## 💡 Later (ideas, not scheduled)
 
