@@ -56,6 +56,7 @@ _Last updated: 2026-11-29_
 - [Slack bot front end](https://github.com/aiwithsubh/shipready/issues/32) (#32)
 - [PDF and HTML document ingestion](https://github.com/aiwithsubh/shipready/issues/33) (#33)
 - [Scheduled nightly eval runs with alerts](https://github.com/aiwithsubh/shipready/issues/34) (#34)
+- [Incremental ingestion (skip files that haven't changed)](https://github.com/aiwithsubh/shipready/issues/35) (#35)
 
 ## ✅ Shipped
 
