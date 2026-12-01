@@ -2,17 +2,18 @@
 
 Generated from GitHub [milestones](https://github.com/aiwithsubh/shipready/milestones) and [issues](https://github.com/aiwithsubh/shipready/issues) by `scripts/update_roadmap.py`. Don't edit by hand. Release notes: [CHANGELOG.md](CHANGELOG.md).
 
-_Last updated: 2026-11-29_
+_Last updated: 2026-12-01_
 
 ## Releases
 
 | Version | Theme | Due | Progress |
 |---|---|---|---|
 | [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | Talks to a real LLM | 2026-12-07 | 0/6 features |
-| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Cited answers, live on the internet | 2026-12-14 | 0/6 features |
-| [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | The ship-readiness report | 2026-12-21 | 0/6 features |
-| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Production operations | 2026-12-28 | 0/6 features |
-| [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2026-12-30 | 0/1 features |
+| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Cited answers from your docs | 2026-12-14 | 0/6 features |
+| [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | Live on the internet, with first evals | 2026-12-21 | 0/6 features |
+| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | The ship-readiness report | 2026-12-28 | 0/6 features |
+| [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Production operations | 2027-01-04 | 0/0 features |
+| [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2027-01-07 | 0/1 features |
 
 ## 🚧 Shipping now (v0.1.0)
 
