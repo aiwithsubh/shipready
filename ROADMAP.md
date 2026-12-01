@@ -21,11 +21,11 @@ _Last updated: 2026-12-01_
 - [F02 Split documents into overlapping chunks](https://github.com/aiwithsubh/shipready/issues/2) (#2)
 - [F03 Load a folder of Markdown documents](https://github.com/aiwithsubh/shipready/issues/3) (#3)
 - [F04 First real LLM call with Gemini](https://github.com/aiwithsubh/shipready/issues/4) (#4)
-- [F05 JSON output, retries and Groq fallback](https://github.com/aiwithsubh/shipready/issues/5) (#5)
-- [F06 Cost estimate and structured logs per LLM call](https://github.com/aiwithsubh/shipready/issues/6) (#6)
 
 ## ⏭️ Next
 
+- [F05 JSON output, retries and Groq fallback](https://github.com/aiwithsubh/shipready/issues/5) (#5)
+- [F06 Cost estimate and structured logs per LLM call](https://github.com/aiwithsubh/shipready/issues/6) (#6)
 - [F07 Ingest: embed chunks and save an index](https://github.com/aiwithsubh/shipready/issues/7) (#7)
 - [F08 Retrieve the top-k relevant chunks](https://github.com/aiwithsubh/shipready/issues/8) (#8)
 - [F09 Your API: /health, /version and grounded answers on /ask](https://github.com/aiwithsubh/shipready/issues/9) (#9)
