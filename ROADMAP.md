@@ -13,7 +13,7 @@ _Last updated: 2026-12-01_
 | [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | Cited answers, live on the internet | 2026-12-20 | 0/6 features |
 | [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | The ship-readiness report | 2026-12-27 | 0/6 features |
 | [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Production operations | 2027-01-03 | 0/0 features |
-| [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2027-01-07 | 0/1 features |
+| [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2027-01-10 | 0/1 features |
 
 ## 🚧 Shipping now (v0.1.0)
 
