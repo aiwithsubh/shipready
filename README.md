@@ -14,12 +14,12 @@ ShipReady is built for the step most pilots fail: proving to the customer, with 
 ## Roadmap
 | Release | Theme | Due |
 |---|---|---|
-| v0.1.0 | Talks to a real LLM: project skeleton, document loading, chunking, first Gemini call | 2026-12-06 |
-| v0.2.0 | Reliable LLM calls and retrieval from scratch: Pydantic JSON, retries + Groq fallback, cost logging, embeddings, top-k search | 2026-12-13 |
-| v0.3.0 | Cited answers, live on the internet: FastAPI service, Notion ingestion, rate + cost limits, public URL, hit@k | 2026-12-20 |
-| v0.4.0 | The ship-readiness report: LLM judge, engineer report + one-page go-live brief, customer pilot demo, injection + PII checks | 2026-12-27 |
-| v0.5.0 | Production operations: traces, Postgres + pgvector, ops dashboard | 2027-01-03 |
-| v1.0.0 | Launch: triage agent, MCP server, public dashboard + docker compose, fixes requested by real users, system-design notes | 2027-01-10 |
+| v0.1.0 | Loads and chunks your documents: project skeleton, document loading, chunking | 2026-12-06 |
+| v0.2.0 | Talks to a real LLM, reliably, and retrieves from scratch: first Gemini call, Pydantic JSON, retries + Groq fallback, cost logging, embeddings, top-k search | 2026-12-13 |
+| v0.3.0 | Cited answers, live on the internet: FastAPI service, Notion ingestion, rate + cost limits, public URL | 2026-12-20 |
+| v0.4.0 | Evals and the ship-readiness report: hit@k, LLM judge, engineer report + one-page go-live brief, customer pilot demo, injection tests | 2026-12-27 |
+| v0.5.0 | Guardrails and production data: PII redaction, traces, Postgres + pgvector | 2027-01-03 |
+| v1.0.0 | Launch: ops dashboard, triage agent, MCP server, public dashboard + docker compose, fixes requested by real users, system-design notes | 2027-01-10 |
 
 - **[ROADMAP.md](ROADMAP.md):** shipped / shipping now / next / later, regenerated automatically from GitHub issues
 - **[CHANGELOG.md](CHANGELOG.md):** what changed in each release
