@@ -8,11 +8,11 @@ _Last updated: 2026-12-01_
 
 | Version | Theme | Due | Progress |
 |---|---|---|---|
-| [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | Talks to a real LLM | 2026-12-06 | 0/6 features |
-| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Reliable LLM calls and retrieval from scratch | 2026-12-13 | 0/6 features |
+| [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | Loads and chunks your documents | 2026-12-06 | 0/6 features |
+| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Talks to a real LLM, reliably, and retrieves from scratch | 2026-12-13 | 0/6 features |
 | [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | Cited answers, live on the internet | 2026-12-20 | 0/6 features |
-| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | The ship-readiness report | 2026-12-27 | 0/6 features |
-| [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Production operations | 2027-01-03 | 0/0 features |
+| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Evals and the ship-readiness report | 2026-12-27 | 0/6 features |
+| [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Guardrails and production data | 2027-01-03 | 0/0 features |
 | [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2027-01-10 | 0/1 features |
 
 ## 🚧 Shipping now (v0.1.0)
@@ -20,10 +20,10 @@ _Last updated: 2026-12-01_
 - [F01 Project setup: a uv package with tests and a clean lint](https://github.com/aiwithsubh/shipready/issues/1) (#1)
 - [F02 Split documents into overlapping chunks](https://github.com/aiwithsubh/shipready/issues/2) (#2)
 - [F03 Load a folder of Markdown documents](https://github.com/aiwithsubh/shipready/issues/3) (#3)
-- [F04 First real LLM call with Gemini](https://github.com/aiwithsubh/shipready/issues/4) (#4)
 
 ## ⏭️ Next
 
+- [F04 First real LLM call with Gemini](https://github.com/aiwithsubh/shipready/issues/4) (#4)
 - [F05 JSON output, retries and Groq fallback](https://github.com/aiwithsubh/shipready/issues/5) (#5)
 - [F06 Cost estimate and structured logs per LLM call](https://github.com/aiwithsubh/shipready/issues/6) (#6)
 - [F07 Ingest: embed chunks and save an index](https://github.com/aiwithsubh/shipready/issues/7) (#7)
