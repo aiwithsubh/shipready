@@ -2,29 +2,29 @@
 
 Generated from GitHub [milestones](https://github.com/aiwithsubh/shipready/milestones) and [issues](https://github.com/aiwithsubh/shipready/issues) by `scripts/update_roadmap.py`. Don't edit by hand. Release notes: [CHANGELOG.md](CHANGELOG.md).
 
-_Last updated: 2026-12-01_
+_Last updated: 2026-12-04_
 
 ## Releases
 
 | Version | Theme | Due | Progress |
 |---|---|---|---|
-| [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | Loads and chunks your documents | 2026-12-06 | 0/6 features |
-| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Talks to a real LLM, reliably, and retrieves from scratch | 2026-12-13 | 0/6 features |
-| [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | Cited answers, live on the internet | 2026-12-20 | 0/6 features |
-| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Evals and the ship-readiness report | 2026-12-27 | 0/6 features |
-| [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Guardrails and production data | 2027-01-03 | 0/0 features |
-| [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2027-01-10 | 0/1 features |
+| [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | Loads, chunks and talks to a real LLM | 2026-12-13 | 0/6 features |
+| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Retrieval and a cited-answer API | 2026-12-20 | 0/6 features |
+| [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | Live, and measured | 2026-12-27 | 0/6 features |
+| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Pilot-ready, with an agent and MCP | 2027-01-03 | 0/6 features |
+| [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Orchestrated agents, a customer UI and the cloud | 2027-01-10 | 0/0 features |
+| [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2027-01-17 | 0/1 features |
 
 ## 🚧 Shipping now (v0.1.0)
 
 - [F01 Project setup: a uv package with tests and a clean lint](https://github.com/aiwithsubh/shipready/issues/1) (#1)
 - [F02 Split documents into overlapping chunks](https://github.com/aiwithsubh/shipready/issues/2) (#2)
 - [F03 Load a folder of Markdown documents](https://github.com/aiwithsubh/shipready/issues/3) (#3)
+- [F04 First real LLM call with Gemini](https://github.com/aiwithsubh/shipready/issues/4) (#4)
+- [F05 JSON output, retries and Groq fallback](https://github.com/aiwithsubh/shipready/issues/5) (#5)
 
 ## ⏭️ Next
 
-- [F04 First real LLM call with Gemini](https://github.com/aiwithsubh/shipready/issues/4) (#4)
-- [F05 JSON output, retries and Groq fallback](https://github.com/aiwithsubh/shipready/issues/5) (#5)
 - [F06 Cost estimate and structured logs per LLM call](https://github.com/aiwithsubh/shipready/issues/6) (#6)
 - [F07 Ingest: embed chunks and save an index](https://github.com/aiwithsubh/shipready/issues/7) (#7)
 - [F08 Retrieve the top-k relevant chunks](https://github.com/aiwithsubh/shipready/issues/8) (#8)
