@@ -13,7 +13,7 @@ _Last updated: 2026-12-04_
 | [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | Live, and measured | 2026-12-27 | 0/6 features |
 | [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Pilot-ready, with an agent and MCP | 2027-01-03 | 0/6 features |
 | [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Orchestrated agents, a customer UI and the cloud | 2027-01-10 | 0/5 features |
-| [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2027-01-17 | 0/1 features |
+| [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2027-01-17 | 0/5 features |
 
 ## 🚧 Shipping now (v0.1.0)
 
@@ -40,11 +40,9 @@ _Last updated: 2026-12-04_
 - [F18 PII redaction before LLM calls and logs](https://github.com/aiwithsubh/shipready/issues/18) (#18)
 - [F19 Trace every request + Streamlit ops dashboard](https://github.com/aiwithsubh/shipready/issues/19) (#19)
 - [F20 Postgres + pgvector on Neon](https://github.com/aiwithsubh/shipready/issues/20) (#20)
-- [F21 Ops dashboard (Streamlit)](https://github.com/aiwithsubh/shipready/issues/21) (#21)
 - [F22 Triage agent on a hand-built harness](https://github.com/aiwithsubh/shipready/issues/22) (#22)
 - [F23 MCP server: ask and run_eval tools](https://github.com/aiwithsubh/shipready/issues/23) (#23)
 - [F24 docker compose (API + database + UI) and CI](https://github.com/aiwithsubh/shipready/issues/24) (#24)
-- [F25 First fixes requested by real users](https://github.com/aiwithsubh/shipready/issues/25) (#25)
 - [F27 Hybrid search + reranker, measured with hit@k](https://github.com/aiwithsubh/shipready/issues/27) (#27)
 - [F30 Slack app: ask ShipReady from Slack](https://github.com/aiwithsubh/shipready/issues/32) (#32)
 - [F29 Nightly evals on AWS Lambda + EventBridge](https://github.com/aiwithsubh/shipready/issues/34) (#34)
@@ -53,6 +51,8 @@ _Last updated: 2026-12-04_
 
 ## 💡 Later (ideas, not scheduled)
 
+- [F21 Ops dashboard (Streamlit)](https://github.com/aiwithsubh/shipready/issues/21) (#21)
+- [F25 First fixes requested by real users](https://github.com/aiwithsubh/shipready/issues/25) (#25)
 - [Model-swap comparison (same eval set on two models, score diff)](https://github.com/aiwithsubh/shipready/issues/26) (#26)
 - [GitHub Action: run ShipReady on every pull request](https://github.com/aiwithsubh/shipready/issues/28) (#28)
 - [More model providers (Claude, OpenAI, local Ollama)](https://github.com/aiwithsubh/shipready/issues/29) (#29)
