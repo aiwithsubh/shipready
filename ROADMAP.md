@@ -22,15 +22,15 @@ _Last updated: 2026-12-04_
 - [F03 Load a folder of Markdown documents](https://github.com/aiwithsubh/shipready/issues/3) (#3)
 - [F04 First real LLM call with Gemini](https://github.com/aiwithsubh/shipready/issues/4) (#4)
 - [F05 JSON output, retries and Groq fallback](https://github.com/aiwithsubh/shipready/issues/5) (#5)
+- [F06 Cost estimate and structured logs per LLM call](https://github.com/aiwithsubh/shipready/issues/6) (#6)
 
 ## ⏭️ Next
 
-- [F06 Cost estimate and structured logs per LLM call](https://github.com/aiwithsubh/shipready/issues/6) (#6)
 - [F07 Ingest: embed chunks and save an index](https://github.com/aiwithsubh/shipready/issues/7) (#7)
 - [F08 Retrieve the top-k relevant chunks](https://github.com/aiwithsubh/shipready/issues/8) (#8)
 - [F09 Your API: /health, /version and grounded answers on /ask](https://github.com/aiwithsubh/shipready/issues/9) (#9)
 - [F10 Ingest straight from Notion](https://github.com/aiwithsubh/shipready/issues/10) (#10)
-- [F11 Rate limit and daily cost cap](https://github.com/aiwithsubh/shipready/issues/11) (#11)
+- [F11 LLM gateway: fallback routing, circuit breaker, rate limit and cost cap](https://github.com/aiwithsubh/shipready/issues/11) (#11)
 - [F12 Deploy the API to Render (public URL)](https://github.com/aiwithsubh/shipready/issues/12) (#12)
 - [F13 Golden set and retrieval eval (hit@k)](https://github.com/aiwithsubh/shipready/issues/13) (#13)
 - [F14 LLM-as-judge for faithfulness and relevance](https://github.com/aiwithsubh/shipready/issues/14) (#14)
