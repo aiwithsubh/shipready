@@ -12,7 +12,7 @@ _Last updated: 2026-12-04_
 | [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Retrieval and a cited-answer API | 2026-12-20 | 0/6 features |
 | [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | Live, and measured | 2026-12-27 | 0/6 features |
 | [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Pilot-ready, with an agent and MCP | 2027-01-03 | 0/6 features |
-| [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Orchestrated agents, a customer UI and the cloud | 2027-01-10 | 0/0 features |
+| [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Orchestrated agents, a customer UI and the cloud | 2027-01-10 | 0/5 features |
 | [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2027-01-17 | 0/1 features |
 
 ## 🚧 Shipping now (v0.1.0)
@@ -38,25 +38,27 @@ _Last updated: 2026-12-04_
 - [F16 Customer pilot demo scenario](https://github.com/aiwithsubh/shipready/issues/16) (#16)
 - [F17 Prompt-injection test pack](https://github.com/aiwithsubh/shipready/issues/17) (#17)
 - [F18 PII redaction before LLM calls and logs](https://github.com/aiwithsubh/shipready/issues/18) (#18)
-- [F19 Trace every request](https://github.com/aiwithsubh/shipready/issues/19) (#19)
+- [F19 Trace every request + Streamlit ops dashboard](https://github.com/aiwithsubh/shipready/issues/19) (#19)
 - [F20 Postgres + pgvector on Neon](https://github.com/aiwithsubh/shipready/issues/20) (#20)
 - [F21 Ops dashboard (Streamlit)](https://github.com/aiwithsubh/shipready/issues/21) (#21)
 - [F22 Triage agent on a hand-built harness](https://github.com/aiwithsubh/shipready/issues/22) (#22)
 - [F23 MCP server: ask and run_eval tools](https://github.com/aiwithsubh/shipready/issues/23) (#23)
-- [F24 Deploy the dashboard + docker compose](https://github.com/aiwithsubh/shipready/issues/24) (#24)
+- [F24 docker compose (API + database + UI) and CI](https://github.com/aiwithsubh/shipready/issues/24) (#24)
 - [F25 First fixes requested by real users](https://github.com/aiwithsubh/shipready/issues/25) (#25)
+- [F27 Hybrid search + reranker, measured with hit@k](https://github.com/aiwithsubh/shipready/issues/27) (#27)
+- [F30 Slack app: ask ShipReady from Slack](https://github.com/aiwithsubh/shipready/issues/32) (#32)
+- [F29 Nightly evals on AWS Lambda + EventBridge](https://github.com/aiwithsubh/shipready/issues/34) (#34)
+- [F28 Multi-agent orchestration in LangGraph (supervisor + specialists)](https://github.com/aiwithsubh/shipready/issues/36) (#36)
+- [F26 Customer demo UI in TypeScript (Next.js)](https://github.com/aiwithsubh/shipready/issues/37) (#37)
 
 ## 💡 Later (ideas, not scheduled)
 
 - [Model-swap comparison (same eval set on two models, score diff)](https://github.com/aiwithsubh/shipready/issues/26) (#26)
-- [Hybrid search (keyword BM25 + vectors) and a reranker](https://github.com/aiwithsubh/shipready/issues/27) (#27)
 - [GitHub Action: run ShipReady on every pull request](https://github.com/aiwithsubh/shipready/issues/28) (#28)
 - [More model providers (Claude, OpenAI, local Ollama)](https://github.com/aiwithsubh/shipready/issues/29) (#29)
 - [Versioned eval datasets](https://github.com/aiwithsubh/shipready/issues/30) (#30)
 - [Multi-tenant API keys and per-key usage limits](https://github.com/aiwithsubh/shipready/issues/31) (#31)
-- [Slack bot front end](https://github.com/aiwithsubh/shipready/issues/32) (#32)
 - [PDF and HTML document ingestion](https://github.com/aiwithsubh/shipready/issues/33) (#33)
-- [Scheduled nightly eval runs with alerts](https://github.com/aiwithsubh/shipready/issues/34) (#34)
 - [Incremental ingestion (skip files that haven't changed)](https://github.com/aiwithsubh/shipready/issues/35) (#35)
 
 ## ✅ Shipped
