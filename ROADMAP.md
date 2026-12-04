@@ -41,7 +41,7 @@ _Last updated: 2026-12-04_
 - [F19 Trace every request](https://github.com/aiwithsubh/shipready/issues/19) (#19)
 - [F20 Postgres + pgvector on Neon](https://github.com/aiwithsubh/shipready/issues/20) (#20)
 - [F21 Ops dashboard (Streamlit)](https://github.com/aiwithsubh/shipready/issues/21) (#21)
-- [F22 Triage agent for failed eval cases](https://github.com/aiwithsubh/shipready/issues/22) (#22)
+- [F22 Triage agent on a hand-built harness](https://github.com/aiwithsubh/shipready/issues/22) (#22)
 - [F23 MCP server: ask and run_eval tools](https://github.com/aiwithsubh/shipready/issues/23) (#23)
 - [F24 Deploy the dashboard + docker compose](https://github.com/aiwithsubh/shipready/issues/24) (#24)
 - [F25 First fixes requested by real users](https://github.com/aiwithsubh/shipready/issues/25) (#25)
