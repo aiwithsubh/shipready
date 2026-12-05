@@ -50,10 +50,27 @@ def issue_line(issue):
     return f"- [{issue['title']}]({issue['html_url']}) (#{issue['number']})"
 
 
+def count_issues(issues):
+    """Open and closed issues per milestone title, counted from the issues themselves.
+    (GitHub's own milestone counters can lag behind after issues move between milestones.)"""
+    counts = {}
+    for issue in issues:
+        if issue["milestone"]:
+            title = issue["milestone"]["title"]
+            open_count, closed_count = counts.get(title, (0, 0))
+            if issue["state"] == "open":
+                open_count += 1
+            else:
+                closed_count += 1
+            counts[title] = (open_count, closed_count)
+    return counts
+
+
 def build_markdown(milestones, issues):
     # Milestones are named after versions (v0.1.0 ...); sort them by due date.
     milestones = sorted(milestones, key=lambda m: m.get("due_on") or "9999")
-    open_milestones = [m for m in milestones if m["state"] == "open" and m["open_issues"] > 0]
+    counts = count_issues(issues)
+    open_milestones = [m for m in milestones if m["state"] == "open" and counts.get(m["title"], (0, 0))[0] > 0]
     current = open_milestones[0]["title"] if open_milestones else None
 
     shipped, now, upcoming, later = [], [], [], []
@@ -85,9 +102,10 @@ def build_markdown(milestones, issues):
         "|---|---|---|---|",
     ]
     for m in milestones:
-        total = m["open_issues"] + m["closed_issues"]
+        open_count, closed_count = counts.get(m["title"], (0, 0))
+        total = open_count + closed_count
         due = (m.get("due_on") or "")[:10]
-        status = "✅ shipped" if total and m["open_issues"] == 0 else f"{m['closed_issues']}/{total} features"
+        status = "✅ shipped" if total and open_count == 0 else f"{closed_count}/{total} features"
         theme = (m.get("description") or "").split(".")[0]
         lines.append(f"| [{m['title']}]({m['html_url']}) | {theme} | {due} | {status} |")
 
