@@ -9,10 +9,10 @@ _Last updated: 2026-12-05_
 | Version | Theme | Due | Progress |
 |---|---|---|---|
 | [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | Loads, chunks and talks to a real LLM | 2026-12-13 | 0/6 features |
-| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Retrieval and a cited-answer API | 2026-12-20 | 0/6 features |
-| [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | Live, and measured | 2026-12-27 | 0/6 features |
-| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Pilot-ready, with an agent and MCP | 2027-01-03 | 0/6 features |
-| [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Orchestrated agents, a customer UI and the cloud | 2027-01-10 | 0/5 features |
+| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Retrieval and a cited-answer API | 2026-12-20 | 0/5 features |
+| [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | Live, and measured | 2026-12-27 | 0/4 features |
+| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Pilot-ready, with an agent and MCP | 2027-01-03 | 0/4 features |
+| [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Orchestrated agents, a customer UI and the cloud | 2027-01-10 | 0/4 features |
 | [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Launch | 2027-01-17 | 0/5 features |
 
 ## 🚧 Shipping now (v0.1.0)
