@@ -6,7 +6,7 @@ Everything below takes about 15 minutes a day once it's a habit.
 ## The daily loop (one feature = one issue = one pull request)
 
 1. **Pick today's issue.** It's on the [current milestone](https://github.com/aiwithsubh/shipready/milestones)
-   and on today's card on the [roadmap site](https://aiwithsubh.github.io/ai-career-os/). Assign it to yourself.
+   and on today's card on the [roadmap site](https://aiwithsubh.github.io/ai-career-os/45/). Assign it to yourself.
 2. **Branch.**
    ```bash
    git switch main && git pull && git switch -c feat/f04-gemini-provider
