@@ -2,7 +2,7 @@
 
 Generated from GitHub [milestones](https://github.com/aiwithsubh/shipready/milestones) and [issues](https://github.com/aiwithsubh/shipready/issues) by `scripts/update_roadmap.py`. Don't edit by hand. Release notes: [CHANGELOG.md](CHANGELOG.md).
 
-_Last updated: 2026-12-04_
+_Last updated: 2026-12-05_
 
 ## Releases
 
