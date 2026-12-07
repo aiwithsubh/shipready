@@ -12,14 +12,16 @@ Most AI pilots never go live. MIT NANDA's *GenAI Divide* study found that of org
 ShipReady is built for the step most pilots fail: proving to the customer, with evidence, that the assistant is ready. It complements eval tools like promptfoo, ragas and Braintrust rather than replacing them.
 
 ## Roadmap
-| Release | Theme | Due |
-|---|---|---|
-| v0.1.0 | Loads, chunks and talks to a real LLM: project skeleton, chunking, document loading, first Gemini call, Pydantic JSON + retries + Groq fallback, cost logging | 2026-12-13 |
-| v0.2.0 | Retrieval and a cited-answer API: embeddings, top-k search, FastAPI service with citations, Notion ingestion, LLM gateway (routing, fallback, circuit breaker, rate + cost limits) | 2026-12-20 |
-| v0.3.0 | Live, and measured: public URL, hit@k, LLM judge, engineer report + one-page go-live brief | 2026-12-27 |
-| v0.4.0 | Pilot-ready, with an agent and MCP: customer pilot demo, injection tests, triage agent on a hand-built harness, MCP server | 2027-01-03 |
-| v0.5.0 | Orchestrated agents, a customer UI and the cloud: Postgres + pgvector, multi-agent orchestration, TypeScript customer UI, nightly evals on AWS | 2027-01-10 |
-| v1.0.0 | Launch: docker compose + CI, traces + Streamlit ops dashboard, PII redaction, hybrid search + reranker, Slack app, fixes requested by real users | 2027-01-17 |
+| Release | Codename | Theme | Due |
+|---|---|---|---|
+| v0.1.0 | **Keel** | Loads, chunks and talks to a real LLM: ShipReady Core, Smart Chunking, Folder Import, Model Connect, Structured Replies, Cost Meter | 2026-12-13 |
+| v0.2.0 | **Compass** | Retrieval and a cited-answer API: Knowledge Index, Source Finder, Cited Answers, Notion Sync, Model Gateway | 2026-12-20 |
+| v0.3.0 | **Sea Trials** | Live, and measured: ShipReady Cloud, Retrieval Scorecard, AI Judge, Go-Live Brief | 2026-12-27 |
+| v0.4.0 | **Harbor Pilot** | Pilot-ready, with an agent and MCP: Pilot Playbook, Injection Shield, Triage Agent, ShipReady MCP | 2027-01-03 |
+| v0.5.0 | **Fleet** | Orchestrated agents, a customer UI and the cloud: Vector Vault, Agent Crew, Customer Console, Night Watch | 2027-01-10 |
+| v1.0.0 | **Maiden Voyage** | Launch: Quickstart, Ops Radar, PII Guard, Precision Search, ShipReady for Slack | 2027-01-17 |
+
+Codenames follow one theme, building a ship from the keel to its maiden voyage. Each feature has a product name; issues, branches and pull requests stay technical. See [how things are named](docs/RELEASING.md#how-things-are-named).
 
 - **[ROADMAP.md](ROADMAP.md):** shipped / shipping now / next / later, regenerated automatically from GitHub issues
 - **[CHANGELOG.md](CHANGELOG.md):** what changed in each release
