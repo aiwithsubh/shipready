@@ -5,20 +5,11 @@ Everything below takes about 15 minutes a day once it's a habit.
 
 ## How things are named
 
-Product teams name things at two levels, and ShipReady does the same:
+- **Each release has a version and a name.** The version (`v0.2.0`) is for engineers; the name describes what the release makes possible, for release notes and launch posts: "ShipReady v0.2.0, Reliable LLM Core".
 
-| What | Who reads it | Example |
-|---|---|---|
-| **Release version** (semver) | engineers, package managers | `v0.1.0` |
-| **Release codename** | the team, launch posts | **Keel** (theme: building a ship, from Keel to Maiden Voyage) |
-| **Feature product name** | customers, release notes, LinkedIn | **Smart Chunking** |
-| Issue, branch, PR, commit | engineers | `F02 Smart Chunking: Split documents into overlapping chunks`, `feat/f02-smart-chunking`, `feat(chunking): split text into overlapping chunks` |
-
-Codenames: v0.1.0 **Keel** · v0.2.0 **Compass** · v0.3.0 **Sea Trials** · v0.4.0 **Harbor Pilot** · v0.5.0 **Fleet** · v1.0.0 **Maiden Voyage**.
-Every feature's product name is in its issue title.
-
-- In `CHANGELOG.md`, start each line with the product name: `- **Smart Chunking:** split long documents into overlapping chunks (#2)`.
-- Commit messages and PR titles describe the code change (`feat(chunking): ...`); product names belong in the changelog and release notes.
+  v0.1.0 **AI Document Pipeline** · v0.2.0 **Reliable LLM Core** · v0.3.0 **Grounded RAG Engine** · v0.4.0 **Go-Live Evaluation Suite** · v0.5.0 **Pilot-Ready Agent Toolkit** · v1.0.0 **Production AI Deployment Kit**
+- **Features keep plain, technical titles:** `F02 Split documents into overlapping chunks`, branch `feat/f02-chunking`, commit `feat(chunking): split text into overlapping chunks`.
+- **Every feature issue starts with a ticket:** who asked (the customer or the engineering manager, in this simulated engagement) and the business reason, then "Done when".
 
 ## The daily loop (one feature = one issue = one pull request)
 
@@ -26,7 +17,7 @@ Every feature's product name is in its issue title.
    and on today's card on the [roadmap site](https://aiwithsubh.github.io/ai-career-os/45/). Assign it to yourself.
 2. **Branch.**
    ```bash
-   git switch main && git pull && git switch -c feat/f04-model-connect
+   git switch main && git pull && git switch -c feat/f04-gemini-call
    ```
 3. **Build it with a test.** Its "Done when" checklist in the issue is your definition of done.
 4. **Check locally.**
@@ -47,11 +38,11 @@ something, an eval case, a bug fix. Not README tweaks to keep a streak alive. Re
 **Not finished by the end of the day?** Merge what works behind a clear name (for example "F09 part 1:
 retrieval threshold"), leave the issue open, and finish it on Sunday's buffer time. Don't merge broken code.
 
-## The weekly release (Sundays)
+## The weekly release (Sundays; v1.0.0 on launch day, Thu 21 Jan)
 
 1. Make sure every issue in the week's milestone is closed, or move unfinished ones to the next milestone
    (this is normal; real teams do it too).
-2. In `CHANGELOG.md`, rename `[Unreleased]` to `[0.X.0] - YYYY-MM-DD` (codename after it, e.g. `[0.1.0] - 2026-12-13 · Keel`) and add a new empty `[Unreleased]`.
+2. In `CHANGELOG.md`, rename `[Unreleased]` to `[0.X.0] - YYYY-MM-DD` (release name after it, e.g. `[0.1.0] - 2026-12-13 · AI Document Pipeline`) and add a new empty `[Unreleased]`.
 3. Bump the version in `pyproject.toml` and `src/shipready/__init__.py`, then commit:
    `chore: release v0.X.0`.
 4. Tag and publish the release (GitHub writes the list of merged PRs for you):
@@ -60,7 +51,7 @@ retrieval threshold"), leave the issue open, and finish it on Sunday's buffer ti
    ```
 
    ```bash
-   gh release create v0.X.0 --title "v0.X.0 “<Codename>”: <theme>" --generate-notes
+   gh release create v0.X.0 --title "v0.X.0: <Release name>" --generate-notes
    ```
 5. Edit the release on GitHub: paste the template below at the top and attach the demo.
 6. Close the milestone. Post the release on LinkedIn with the demo and the live link.
@@ -68,14 +59,14 @@ retrieval threshold"), leave the issue open, and finish it on Sunday's buffer ti
 ### Release notes template
 
 ```markdown
-## v0.X.0 “<Codename>”: <theme in a few words>
+## v0.X.0: <Release name>
 
 **What you can do now:** <one sentence a non-engineer understands>
 
 **Demo:** <60-second video or GIF> · **Try it:** <live URL>
 
 ### Highlights
-- **<Product name>**: <what it does, and the number that proves it, e.g. "Retrieval Scorecard: hit@5 = 0.85 on 20 golden questions">
+- <feature>: <what it does, and the number that proves it, e.g. "hit@5 = 0.85 on 20 golden questions">
 
 ### Built because of feedback
 - <change> (requested in #<issue> by a user)
@@ -84,7 +75,7 @@ retrieval threshold"), leave the issue open, and finish it on Sunday's buffer ti
 - <what doesn't work yet, honestly>
 
 ### Next
-- <next codename>: <its theme>, see ROADMAP.md
+- <next release name>: see ROADMAP.md
 ```
 
 ## Getting real users (from v0.2.0)
