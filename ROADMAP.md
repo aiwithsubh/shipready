@@ -9,9 +9,9 @@ _Last updated: 2026-12-08_
 | Version | Theme | Due | Progress |
 |---|---|---|---|
 | [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | AI Document Pipeline: Loads, chunks and makes a first LLM call | 2026-12-13 | 0/4 features |
-| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Reliable LLM Core: Reliable LLM calls and retrieval | 2026-12-20 | 0/7 features |
+| [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Reliable LLM Core: Reliable LLM calls and retrieval | 2026-12-20 | 0/4 features |
 | [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | Grounded RAG Engine: A cited-answer API, live | 2026-12-27 | 0/4 features |
-| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Go-Live Evaluation Suite: Measured, and pilot-ready | 2027-01-03 | 0/4 features |
+| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Go-Live Evaluation Suite: Measured, and pilot-ready | 2027-01-03 | 0/7 features |
 | [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Pilot-Ready Agent Toolkit: Safe agents and MCP | 2027-01-10 | 0/4 features |
 | [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Production AI Deployment Kit: Launch | 2027-01-21 | 0/5 features |
 
@@ -26,16 +26,16 @@ _Last updated: 2026-12-08_
 
 - [F05 JSON output, retries and Groq fallback](https://github.com/aiwithsubh/shipready/issues/5) (#5)
 - [F06 Cost estimate and structured logs per LLM call](https://github.com/aiwithsubh/shipready/issues/6) (#6)
-- [F07 Knowledge Index: Ingest: embed chunks and save an index](https://github.com/aiwithsubh/shipready/issues/7) (#7)
-- [F08 Source Finder: Retrieve the top-k relevant chunks](https://github.com/aiwithsubh/shipready/issues/8) (#8)
-- [F09 Cited Answers: Your API: /health, /version and grounded answers on /ask](https://github.com/aiwithsubh/shipready/issues/9) (#9)
-- [F10 Notion Sync: Ingest straight from Notion](https://github.com/aiwithsubh/shipready/issues/10) (#10)
-- [F11 Model Gateway: LLM gateway: fallback routing, circuit breaker, rate limit and cost cap](https://github.com/aiwithsubh/shipready/issues/11) (#11)
-- [F12 ShipReady Cloud: Deploy the API to Render (public URL)](https://github.com/aiwithsubh/shipready/issues/12) (#12)
-- [F13 Retrieval Scorecard: Golden set and retrieval eval (hit@k)](https://github.com/aiwithsubh/shipready/issues/13) (#13)
-- [F14 AI Judge: LLM-as-judge for faithfulness and relevance](https://github.com/aiwithsubh/shipready/issues/14) (#14)
-- [F15 Go-Live Brief: SHIP / FIX-FIRST report + one-page go-live brief](https://github.com/aiwithsubh/shipready/issues/15) (#15)
-- [F16 Pilot Playbook: Customer pilot demo scenario](https://github.com/aiwithsubh/shipready/issues/16) (#16)
+- [F07 Ingest: embed chunks and save an index](https://github.com/aiwithsubh/shipready/issues/7) (#7)
+- [F08 Retrieve the top-k relevant chunks](https://github.com/aiwithsubh/shipready/issues/8) (#8)
+- [F09 Your API: /health, /version and grounded answers on /ask](https://github.com/aiwithsubh/shipready/issues/9) (#9)
+- [F10 Ingest straight from Notion](https://github.com/aiwithsubh/shipready/issues/10) (#10)
+- [F11 LLM gateway: fallback routing, circuit breaker, rate limit and cost cap](https://github.com/aiwithsubh/shipready/issues/11) (#11)
+- [F12 Deploy the API to Render (public URL)](https://github.com/aiwithsubh/shipready/issues/12) (#12)
+- [F13 Golden set and retrieval eval (hit@k)](https://github.com/aiwithsubh/shipready/issues/13) (#13)
+- [F14 LLM-as-judge for faithfulness and relevance](https://github.com/aiwithsubh/shipready/issues/14) (#14)
+- [F15 SHIP / FIX-FIRST report + one-page go-live brief](https://github.com/aiwithsubh/shipready/issues/15) (#15)
+- [F16 Customer pilot demo scenario](https://github.com/aiwithsubh/shipready/issues/16) (#16)
 - [F17 Injection Shield: Prompt-injection test pack](https://github.com/aiwithsubh/shipready/issues/17) (#17)
 - [F18 PII Guard: PII redaction before LLM calls and logs](https://github.com/aiwithsubh/shipready/issues/18) (#18)
 - [F19 Ops Radar: Trace every request + Streamlit ops dashboard](https://github.com/aiwithsubh/shipready/issues/19) (#19)
