@@ -11,9 +11,9 @@ _Last updated: 2026-12-08_
 | [v0.1.0](https://github.com/aiwithsubh/shipready/milestone/1) | AI Document Pipeline: Loads, chunks and makes a first LLM call | 2026-12-13 | 0/4 features |
 | [v0.2.0](https://github.com/aiwithsubh/shipready/milestone/2) | Reliable LLM Core: Reliable LLM calls and retrieval | 2026-12-20 | 0/4 features |
 | [v0.3.0](https://github.com/aiwithsubh/shipready/milestone/3) | Grounded RAG Engine: A cited-answer API, live | 2026-12-27 | 0/4 features |
-| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Go-Live Evaluation Suite: Measured, and pilot-ready | 2027-01-03 | 0/7 features |
+| [v0.4.0](https://github.com/aiwithsubh/shipready/milestone/4) | Go-Live Evaluation Suite: Measured, and pilot-ready | 2027-01-03 | 0/4 features |
 | [v0.5.0](https://github.com/aiwithsubh/shipready/milestone/6) | Pilot-Ready Agent Toolkit: Safe agents and MCP | 2027-01-10 | 0/4 features |
-| [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Production AI Deployment Kit: Launch | 2027-01-21 | 0/5 features |
+| [v1.0.0](https://github.com/aiwithsubh/shipready/milestone/5) | Production AI Deployment Kit: Launch | 2027-01-21 | 0/8 features |
 
 ## 🚧 Shipping now (v0.1.0)
 
@@ -36,18 +36,18 @@ _Last updated: 2026-12-08_
 - [F14 LLM-as-judge for faithfulness and relevance](https://github.com/aiwithsubh/shipready/issues/14) (#14)
 - [F15 SHIP / FIX-FIRST report + one-page go-live brief](https://github.com/aiwithsubh/shipready/issues/15) (#15)
 - [F16 Customer pilot demo scenario](https://github.com/aiwithsubh/shipready/issues/16) (#16)
-- [F17 Injection Shield: Prompt-injection test pack](https://github.com/aiwithsubh/shipready/issues/17) (#17)
-- [F18 PII Guard: PII redaction before LLM calls and logs](https://github.com/aiwithsubh/shipready/issues/18) (#18)
-- [F19 Ops Radar: Trace every request + Streamlit ops dashboard](https://github.com/aiwithsubh/shipready/issues/19) (#19)
-- [F20 Vector Vault: Postgres + pgvector on Neon](https://github.com/aiwithsubh/shipready/issues/20) (#20)
-- [F22 Triage Agent: Triage agent on a hand-built harness](https://github.com/aiwithsubh/shipready/issues/22) (#22)
-- [F23 ShipReady MCP: MCP server: ask and run_eval tools](https://github.com/aiwithsubh/shipready/issues/23) (#23)
-- [F24 Quickstart: docker compose (API + database + UI) and CI](https://github.com/aiwithsubh/shipready/issues/24) (#24)
-- [F27 Precision Search: Hybrid search + reranker, measured with hit@k](https://github.com/aiwithsubh/shipready/issues/27) (#27)
-- [F30 ShipReady for Slack: Slack app: ask ShipReady from Slack](https://github.com/aiwithsubh/shipready/issues/32) (#32)
-- [F29 Night Watch: Nightly evals on AWS Lambda + EventBridge](https://github.com/aiwithsubh/shipready/issues/34) (#34)
-- [F28 Agent Crew: Multi-agent orchestration in LangGraph (supervisor + specialists)](https://github.com/aiwithsubh/shipready/issues/36) (#36)
-- [F26 Customer Console: Customer demo UI in TypeScript (Next.js)](https://github.com/aiwithsubh/shipready/issues/37) (#37)
+- [F17 Prompt-injection test pack](https://github.com/aiwithsubh/shipready/issues/17) (#17)
+- [F18 PII redaction before LLM calls and logs](https://github.com/aiwithsubh/shipready/issues/18) (#18)
+- [F19 Trace every request + Streamlit ops dashboard](https://github.com/aiwithsubh/shipready/issues/19) (#19)
+- [F20 Postgres + pgvector on Neon](https://github.com/aiwithsubh/shipready/issues/20) (#20)
+- [F22 Triage agent on a hand-built harness](https://github.com/aiwithsubh/shipready/issues/22) (#22)
+- [F23 MCP server: ask and run_eval tools](https://github.com/aiwithsubh/shipready/issues/23) (#23)
+- [F24 docker compose (API + database + UI) and CI](https://github.com/aiwithsubh/shipready/issues/24) (#24)
+- [F27 Hybrid search + reranker, measured with hit@k](https://github.com/aiwithsubh/shipready/issues/27) (#27)
+- [F30 Slack app: ask ShipReady from Slack](https://github.com/aiwithsubh/shipready/issues/32) (#32)
+- [F29 Nightly evals on AWS Lambda + EventBridge](https://github.com/aiwithsubh/shipready/issues/34) (#34)
+- [F28 Multi-agent orchestration in LangGraph (supervisor + specialists)](https://github.com/aiwithsubh/shipready/issues/36) (#36)
+- [F26 Customer demo UI in TypeScript (Next.js)](https://github.com/aiwithsubh/shipready/issues/37) (#37)
 
 ## 💡 Later (ideas, not scheduled)
 
